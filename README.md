@@ -8,7 +8,7 @@
 
 **Masalah:** Info tugas sering dikirim lewat grup chat. Chat yang terus masuk membuat info tugas tertimpa, dan sebagian orang tidak membaca seluruh isi grup. Akibatnya tugas baru disadari saat deadline sudah dekat.
 
-**Calon pengguna:** Mahasiswa yang menerima info tugas dari banyak grup kelas dan dosen.
+**Calon pengguna:** Mahasiswa dan dosen.
 
 **Solusi:** Program C di terminal untuk mencatat tugas, mengurutkannya dari deadline terdekat, mencari tugas berdasarkan tanggal deadline, dan membuat rekap prioritas (terlewat, mendesak, segera, santai).
 
