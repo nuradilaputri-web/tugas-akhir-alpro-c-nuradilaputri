@@ -207,9 +207,6 @@ Algoritma cariDeadline(daftar, jumlah)
     endif
   endif
 ```
-
-Setelah ada satu yang ketemu, program mundur ke tugas pertama di tanggal itu, lalu menampilkan semua tugas yang tanggalnya sama.
-
 ### 3.6 Rekap prioritas
 
 ```
