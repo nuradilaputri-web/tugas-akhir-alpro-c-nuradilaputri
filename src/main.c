@@ -117,7 +117,7 @@ int tambahTugas(struct Tugas daftar[], int jumlah) {
     bersihkanBuffer();
 
     inputTanggal(&baru.hari, &baru.bulan, &baru.tahun);
-    baru.selesai = 0; // otomatis diset belum selesai
+    baru.selesai = 0; 
 
     daftar[jumlah] = baru;
     printf("Data tugas berhasil disimpan!\n");
@@ -320,7 +320,7 @@ void tandaiSelesai(struct Tugas daftar[], int jumlah) {
     }
 }
 
-// Fitur 7: Memuat 5 data contoh untuk keperluan demo
+// Fitur 7: Memuat 5 data contoh 
 int muatDataContoh(struct Tugas daftar[]) {
     strcpy(daftar[0].nama, "Laporan Praktikum");
     strcpy(daftar[0].matkul, "Fisika");
