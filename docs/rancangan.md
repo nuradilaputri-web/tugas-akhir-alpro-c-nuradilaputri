@@ -96,7 +96,6 @@ Algoritma
   while pilihan ≠ 0
 ```
 
-Variabel `sudahUrut` dipakai supaya Binary Search tidak pernah jalan di data yang belum urut.
 
 ### 3.2 Input tanggal dengan validasi
 
